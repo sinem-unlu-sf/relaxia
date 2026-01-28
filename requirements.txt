@@ -1,0 +1,8 @@
+# Python dependencies for Vercel serverless functions
+Pillow==10.1.0
+pytesseract==0.3.10
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Note: Tesseract OCR binary must be installed on the system
+# For Vercel deployment, you may need to use a custom build or alternative OCR service

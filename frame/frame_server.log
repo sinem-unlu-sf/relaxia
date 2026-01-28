@@ -1,0 +1,17 @@
+
+==================================================
+🎯 Relaxia Frame Server
+==================================================
+Connecting to Frame glasses...
+✗ Failed to connect to Frame: No Frame devices found
+
+⚠️  Warning: Could not connect to Frame glasses
+   Make sure your Frame is:
+   - Charged
+   - Powered on
+   - Bluetooth enabled
+   - Paired with this computer
+
+Continue anyway? (y/n): bash: line 1: 77998 Done                    printf 'y
+'
+     77999 Killed: 9               | python frame_server.py
